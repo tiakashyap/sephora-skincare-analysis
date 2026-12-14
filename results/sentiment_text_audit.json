@@ -1,0 +1,46 @@
+{
+  "label_counts": {
+    "positive": 28,
+    "negative": 17,
+    "mixed": 3
+  },
+  "model_directional_accuracy": 1.0,
+  "star_proxy_directional_accuracy": 1.0,
+  "confusion_matrix_negative_positive": [
+    [
+      17,
+      0
+    ],
+    [
+      0,
+      28
+    ]
+  ],
+  "directional_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 17.0
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 28.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 45.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 45.0
+    }
+  }
+}

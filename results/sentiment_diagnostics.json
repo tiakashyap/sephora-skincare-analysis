@@ -1,0 +1,16 @@
+{
+  "products": 1288,
+  "reviews": 135288,
+  "positive_prevalence": 0.7148527585595175,
+  "negative_average_precision": 0.9758214965349049,
+  "confusion_matrix_negative_positive": [
+    [
+      36744,
+      1833
+    ],
+    [
+      4464,
+      92247
+    ]
+  ]
+}

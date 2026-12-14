@@ -1,0 +1,6 @@
+.venv/
+data/
+work/
+__pycache__/
+.DS_Store
+/results/sentiment_predictions.csv

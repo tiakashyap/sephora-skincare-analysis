@@ -1,0 +1,9 @@
+{
+  "mae_delta_full_minus_base": 0.011557023246384022,
+  "paired_product_bootstrap_ci95": [
+    0.004838263918901733,
+    0.018102686869231784
+  ],
+  "products_with_tokens": 1160,
+  "model_products": 1182
+}

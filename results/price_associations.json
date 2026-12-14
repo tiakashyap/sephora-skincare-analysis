@@ -1,0 +1,66 @@
+{
+  "mean_rating: log2_price": {
+    "estimate": 0.07373452702646754,
+    "ci95": [
+      0.03347635277399187,
+      0.11399270127894322
+    ],
+    "products": 1182
+  },
+  "mean_rating: C(price_band, Treatment(reference=0))[T.$25\u2013under $50]": {
+    "estimate": 0.05322577193997735,
+    "ci95": [
+      -0.04256076912513648,
+      0.14901231300509118
+    ],
+    "products": 1182
+  },
+  "mean_rating: C(price_band, Treatment(reference=0))[T.$50\u2013under $100]": {
+    "estimate": 0.15546838872599733,
+    "ci95": [
+      0.045011958866688614,
+      0.26592481858530603
+    ],
+    "products": 1182
+  },
+  "mean_rating: C(price_band, Treatment(reference=0))[T.$100+]": {
+    "estimate": 0.14966174285770587,
+    "ci95": [
+      0.006831348658331071,
+      0.29249213705708066
+    ],
+    "products": 1182
+  },
+  "positive_share: log2_price": {
+    "estimate": 0.022826031479871802,
+    "ci95": [
+      0.010400097150705404,
+      0.0352519658090382
+    ],
+    "products": 1182
+  },
+  "positive_share: C(price_band, Treatment(reference=0))[T.$25\u2013under $50]": {
+    "estimate": 0.019466190580643253,
+    "ci95": [
+      -0.009705982986389836,
+      0.04863836414767635
+    ],
+    "products": 1182
+  },
+  "positive_share: C(price_band, Treatment(reference=0))[T.$50\u2013under $100]": {
+    "estimate": 0.05291315975310964,
+    "ci95": [
+      0.019262617948237706,
+      0.08656370155798157
+    ],
+    "products": 1182
+  },
+  "positive_share: C(price_band, Treatment(reference=0))[T.$100+]": {
+    "estimate": 0.046141925904056795,
+    "ci95": [
+      0.0025608856436799762,
+      0.08972296616443362
+    ],
+    "products": 1182
+  }
+}

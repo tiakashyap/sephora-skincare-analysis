@@ -1,0 +1,41 @@
+{
+  "files": {
+    "product_info.csv": {
+      "bytes": 7912721,
+      "sha256": "d5ddb391be522e7bfcecbba93dd61129217c1381bf14a7580c0f6097ac8da063"
+    },
+    "reviews_0-250.csv": {
+      "bytes": 282260770,
+      "sha256": "97c0e4beb282c8e85172dba7d7d08af454665a9c3cee95e446ae344639e27a82"
+    },
+    "reviews_1250-end.csv": {
+      "bytes": 24193736,
+      "sha256": "54d9ec2339dab3661ce2d58af883f8c8c29080918ce906b0bc0c83997d12cab0"
+    },
+    "reviews_250-500.csv": {
+      "bytes": 100294822,
+      "sha256": "a84ce0dae70025d22d16bd8488d88223e9401a448fad42b10c8446b913c26133"
+    },
+    "reviews_500-750.csv": {
+      "bytes": 56306953,
+      "sha256": "7ebed9367af4325ac3ebef6d21971932d9cb1476aa681cfc91a7fbf0e7f767d5"
+    },
+    "reviews_750-1250.csv": {
+      "bytes": 57980731,
+      "sha256": "2db1f683b8512eda6894f2ebbc3cde5b899c7a680da5bae97ff4f70c0945a6ca"
+    }
+  },
+  "catalog_products": 8494,
+  "scope_catalog_products": 1378,
+  "raw_reviews": 1094411,
+  "valid_rating_reviews": 1094411,
+  "matched_valid_reviews": 720045,
+  "clean_reviews": 719722,
+  "duplicates_removed": 323,
+  "text_reviews": 718781,
+  "recommendation_responses": 604762,
+  "review_dates": [
+    "2008-08-28",
+    "2023-03-21"
+  ]
+}

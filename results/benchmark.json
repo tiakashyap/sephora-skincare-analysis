@@ -1,0 +1,44 @@
+{
+  "cache_materialization_seconds": 0.2852374999783933,
+  "seconds": {
+    "Spark CSV + broadcast": [
+      1.9408820839598775,
+      1.8666589999920689,
+      1.753145458002109
+    ],
+    "Spark Parquet + broadcast": [
+      0.3703455840004608,
+      0.32734179199906066,
+      0.2522471249685623
+    ],
+    "Spark Parquet + shuffle": [
+      0.6326095419935882,
+      0.16294995800126344,
+      0.1465475419536233
+    ],
+    "pandas chunked CSV": [
+      2.2288810840109363,
+      2.20423849998042,
+      2.2791017920244485
+    ],
+    "Spark cached aggregate": [
+      0.028046166989952326,
+      0.02562841703183949,
+      0.024883000005502254
+    ]
+  },
+  "median_seconds": {
+    "Spark CSV + broadcast": 1.8666589999920689,
+    "Spark Parquet + broadcast": 0.32734179199906066,
+    "Spark Parquet + shuffle": 0.16294995800126344,
+    "pandas chunked CSV": 2.2288810840109363,
+    "Spark cached aggregate": 0.02562841703183949
+  },
+  "group_count": 1344,
+  "review_count": 720045,
+  "parquet_bytes": 216829662,
+  "csv_bytes": 521037012,
+  "spark_master": "local[4]",
+  "spark_version": "3.5.5",
+  "conversion_seconds": 4.947643207968213
+}
